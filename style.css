@@ -1,0 +1,6 @@
+body { font-family: sans-serif; background-color: #f4f4f9; color: #333; }
+.container { max-width: 900px; margin: auto; padding: 20px; }
+.card { background: white; border-radius: 12px; padding: 20px; shadow: 0 4px 6px rgba(0,0,0,0.1); }
+button { cursor: pointer; transition: 0.3s; }
+button:hover { opacity: 0.8; }
+.hidden { display: none; } /* This hides the card form when COD is selected */
